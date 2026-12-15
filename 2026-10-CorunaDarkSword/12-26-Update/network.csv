@@ -4,24 +4,20 @@ www.oek6tp0y.com,domain,DarkSword (iOS 18) exploit delivery host (observed on 1 
 hlpegorfs.dev,domain,Coruna loader delivery host (observed on 1 entry domain)
 new.iafs5i.cn,domain,Self-hosted DarkSword (iOS 18) loader and tracking collector host
 iioos.024gss.shop,domain,Coruna loader delivery host (observed on 1 entry domain)
-791983ce.apkload.cc,domain,Coruna Matte iOS MDM / sideload lure host
 my.ipsadminfastcloud.homes,domain,Coruna loader delivery host (observed on 2 entry domains)
 cashbus.org,domain,Coruna loader delivery host (observed on 1 entry domain)
 kindredmix.top,domain,Self-hosted Coruna loader delivery host
 3z87wd.3z87wd.cc,domain,Coruna loader delivery host (observed on 2 entry domains)
 appletrc.com,domain,Coruna loader delivery host (observed on 2 entry domains)
-5b7510c7.apkload.cc,domain,Coruna Matte iOS MDM / sideload lure host
 d2.livefly.shop,domain,Self-hosted Coruna loader delivery host
 api.alcrb.ru,domain,Self-hosted Coruna loader delivery host
 api.bsfa.info,domain,Self-hosted Coruna loader delivery host
 caow.us,domain,Self-hosted Coruna loader delivery host
 nfko48.cam,domain,Shared Coruna loader delivery host (observed across 90 entry domains)
-e3566187.dlapk.cc,domain,Coruna Matte iOS MDM / sideload lure host
 www.huandiebaihuo.top,domain,Coruna loader delivery host (observed on 1 entry domain)
 feiawe3dnq1.com,domain,Coruna loader delivery host (observed on 1 entry domain)
 bv3.fiveice.shop,domain,Self-hosted Coruna loader delivery host
 cdn.emergency.cx,domain,Coruna loader delivery host (observed on 1 entry domain)
-evriowb.xyz,domain,Coruna Matte iOS MDM / sideload lure host
 xin.18881888.me,domain,Coruna loader delivery host (observed on 1 entry domain)
 cdn.dgkhello.icu,domain,Self-hosted Coruna loader delivery host
 eil786npto9u5bq.icu,domain,Coruna loader delivery host (observed on 1 entry domain)
@@ -63,12 +59,12 @@ myhend.cyou,domain,Self-hosted dual-chain Coruna and DarkSword (iOS 18) exploit 
 nfhz6f2pl1izzr6.icu,domain,Coruna loader delivery host (observed on 1 entry domain)
 pozka.icu,domain,Self-hosted dual-chain Coruna and DarkSword (iOS 18) exploit and C2 host
 www.fix-up.cc,domain,DarkSword (iOS 18) exploit delivery host (observed on 3 entry domains)
-gukur.icu,domain,"Self-hosted multi-chain Coruna, DarkSword (iOS 18), and GhostWave C10 exploit and C2 host"
-ac.applecache.top,domain,"Multi-chain Coruna, DarkSword (GHOSTBLADE), and GhostWave C10 delivery host"
-bodpp.com,domain,GhostWave B9 (DarkSword fork) and C10 exploit delivery and C2 host
-4aae3003.apkready.cc,domain,Coruna Matte iOS MDM / sideload lure host
+gukur.icu,domain,Self-hosted dual-chain Coruna and DarkSword (iOS 18) exploit and C2 host
+ac.applecache.top,domain,"Multi-chain Coruna, DarkSword (GHOSTBLADE), and unweaponized GhostWave C10 lab delivery host"
+bodpp.com,domain,GhostWave B9 (DarkSword fork) and unweaponized GhostWave C10 lab exploit delivery and C2 host
+4aae3003.apkready.cc,domain,iOS WebClip/MDM sideload lure loading Coruna through kx2fbuzk5xgciwx.icu
 atmatm.cc,domain,Self-hosted Coruna loader delivery host
-fc9bc1c6.apkget.cc,domain,Coruna Matte iOS MDM / sideload lure host
+fc9bc1c6.apkget.cc,domain,iOS WebClip/MDM sideload lure loading Coruna through kx2fbuzk5xgciwx.icu
 kx2fbuzk5xgciwx.icu,domain,Coruna loader delivery host (observed on 2 entry domains)
 3llqm27abwpzmfd.cc,domain,Dual-chain Coruna and DarkSword (iOS 18) delivery host (observed on 2 entry domains)
 7707y.cc,domain,Self-hosted Coruna loader delivery host
@@ -79,20 +75,20 @@ c.0tx.bar,domain,Coruna multi-stage loader and Stage 1 exploit host (observed on
 cedarwick.top,domain,Self-hosted DarkSword (iOS 18) loader and tracking collector host
 cgmzj.icu,domain,Self-hosted dual-chain Coruna and DarkSword (iOS 18) exploit and C2 host
 demi29.cam,domain,Coruna loader delivery host (observed on 1 entry domain)
-dziro.icu,domain,"Self-hosted multi-chain Coruna, DarkSword (iOS 18), and GhostWave C10 exploit and C2 host"
-hvrjp.icu,domain,"Self-hosted multi-chain Coruna, DarkSword (iOS 18), and GhostWave C10 exploit and C2 host"
+dziro.icu,domain,Self-hosted dual-chain Coruna and DarkSword (iOS 18) exploit and C2 host
+hvrjp.icu,domain,Self-hosted dual-chain Coruna and DarkSword (iOS 18) exploit and C2 host
 hygwk.icu,domain,Self-hosted dual-chain Coruna and DarkSword (iOS 18) exploit and C2 host
 ihuvm.icu,domain,Self-hosted dual-chain Coruna and DarkSword (iOS 18) exploit and C2 host
 land.k8n8.shop,domain,DarkSword (GHOSTBLADE) iOS 18 implant delivery host
-ngrci.icu,domain,"Self-hosted multi-chain Coruna, DarkSword (iOS 18), and GhostWave C10 exploit and C2 host"
+ngrci.icu,domain,Self-hosted dual-chain Coruna and DarkSword (iOS 18) exploit and C2 host
 pdcore01.com,domain,Coruna loader delivery host (observed on 1 entry domain)
 qd.scriptcachehub.com,domain,Coruna loader delivery host (observed on 3 entry domains)
 sugarloom.top,domain,Self-hosted DarkSword (iOS 18) loader and tracking collector host
-ugzag.icu,domain,"Self-hosted multi-chain Coruna, DarkSword (iOS 18), and GhostWave C10 exploit and C2 host"
+ugzag.icu,domain,Self-hosted dual-chain Coruna and DarkSword (iOS 18) exploit and C2 host
 vouulw.cc,domain,Coruna loader delivery host (observed on 1 entry domain)
 www.readthedoc.net,domain,Coruna loader delivery host (observed on 1 entry domain)
 yzn4jttv1k4-7ybvpmu1.icu,domain,Self-hosted Coruna loader delivery host
-zsnuv.icu,domain,"Self-hosted multi-chain Coruna, DarkSword (iOS 18), and GhostWave C10 exploit and C2 host"
+zsnuv.icu,domain,Self-hosted dual-chain Coruna and DarkSword (iOS 18) exploit and C2 host
 ipv6s.icu,domain,Confirmed tracking collector answering HTTP 200 on /api/ip-sync/sync (kindredmix.top)
 uncopyrightable.icu,domain,"Confirmed tracking collector answering HTTP 200 on /api/ip-sync/sync (4.ytlx.shop, 5.jhmg.shop, 5.ytlx.shop)"
 q22l4e7zf0zabxh.icu,domain,Confirmed tracking collector answering HTTP 200 on /api/iptj (huandiebaihuo.top)
@@ -101,16 +97,34 @@ l7bcsnwc7nzr3uo.icu,domain,Confirmed tracking collector answering HTTP 200 on /a
 8df9.cc,domain,"Configured API / tracking collector (2980888.co, 7707y.cc, 933005.vip)"
 n3wmlq0iyn29b01.icu,domain,"Confirmed tracking collector answering HTTP 200 on /api/iptj (adsdzr.ru, jamboplayrush.com)"
 cdn.ipsadminfastcloud.homes,domain,"Confirmed tracking collector answering HTTP 200 on /api/ip-sync/sync (milftube.top, my.ipsadminfastcloud.homes)"
-webclip.tts0u.com,domain,"Coruna Matte iOS WebClip/MDM provisioning backend (4aae3003.apkready.cc, fc9bc1c6.apkget.cc)"
 tm3cg6-5kakd6j9rdo.lol,domain,Embedded infrastructure host (b5ido-8qg3j96fsd1.lol)
+c2.0tx.bar,domain,Confirmed GHOSTBLADE exfiltration and logging C2 answering HTTP 200 on /logs (land.k8n8.shop)
+c.k8n8.shop,domain,Hardcoded default corunaBase/apiBase fallback delivery and C2 host (land.k8n8.shop)
 8df9.cc/api,url,Extracted API / tracking collector base URL (Coruna)
-bodpp.com/api/device/register,url,Extracted C2 device registration endpoint (GhostWave B9 + GhostWave C10)
-bodpp.com/api/ip-sync/sync,url,Observed HTTP 200 visitor-report / tracking beacon endpoint (GhostWave B9 + GhostWave C10)
-bodpp.com/api/log,url,Extracted C2 logging endpoint (GhostWave B9 + GhostWave C10)
-bodpp.com/beacon,url,Extracted C2 check-in beacon endpoint (GhostWave B9 + GhostWave C10)
-bodpp.com/result,url,Extracted C2 command-result upload endpoint (GhostWave B9 + GhostWave C10)
+ac.applecache.top/logs,url,Observed HTTP 200 and extracted C2 logging endpoint (DarkSword GHOSTBLADE)
+ac.applecache.top/stats,url,Extracted C2 exfiltration / telemetry endpoint (DarkSword GHOSTBLADE)
+apple-dns-relay.com/vs/760e277f-a8b3-45e4-95b5-faef86b79997/collect,url,Observed HTTP 200 telemetry / visitor collector endpoint (Coruna + DarkSword)
+b5ido-8qg3j96fsd1.lol/lp-ds/cmd,url,Observed HTTP 200 and extracted post-exploit command-poll C2 endpoint (DarkSword)
+b5ido-8qg3j96fsd1.lol/lp-ds/cmd_result,url,Extracted post-exploit command-result upload C2 endpoint (DarkSword)
+b5ido-8qg3j96fsd1.lol/lp-ds/upload,url,Observed HTTP 200 and extracted post-exploit exfiltration upload C2 endpoint (DarkSword)
+b5ido-8qg3j96fsd1.lol/lp/api/ip-sync,url,Observed HTTP 200 visitor-report / IP-sync tracking endpoint (Coruna + DarkSword)
+b5ido-8qg3j96fsd1.lol/lp/api/track,url,Observed HTTP 200 visitor tracking beacon endpoint (Coruna + DarkSword)
+bodpp.com/api/device/register,url,Extracted C2 device registration endpoint (GhostWave B9 + GhostWave C10 lab)
+bodpp.com/api/gs_state,url,Observed HTTP 200 and extracted exploit state-report endpoint (GhostWave B9 + GhostWave C10 lab)
+bodpp.com/api/ip-sync/sync,url,Observed HTTP 200 visitor-report / tracking beacon endpoint (GhostWave B9 + GhostWave C10 lab)
+bodpp.com/api/log,url,Extracted C2 logging endpoint (GhostWave B9 + GhostWave C10 lab)
+bodpp.com/api/pe_ok,url,Observed HTTP 200 and extracted post-exploit confirmation beacon endpoint (GhostWave B9 + GhostWave C10 lab)
+bodpp.com/api/track,url,Observed HTTP 200 and extracted visitor tracking beacon endpoint (GhostWave B9 + GhostWave C10 lab)
+bodpp.com/beacon,url,Extracted C2 check-in beacon endpoint (GhostWave B9 + GhostWave C10 lab)
+bodpp.com/result,url,Extracted C2 command-result upload endpoint (GhostWave B9 + GhostWave C10 lab)
+bodpp.com/stats,url,Extracted C2 telemetry / stats endpoint (GhostWave B9 + GhostWave C10 lab)
+bodpp.com/war,url,Extracted C2 warning / telemetry endpoint (GhostWave B9 + GhostWave C10 lab)
 bqcrmx.cc/beacon,url,Extracted C2 check-in beacon endpoint (DarkSword)
 bqcrmx.cc/result,url,Extracted C2 command-result upload endpoint (DarkSword)
+c.0tx.bar/api/coruna-ip,url,Observed HTTP 200 IP-check / tracking callback endpoint (Coruna)
+c.0tx.bar/coruna-loot,url,Observed HTTP 200 loot exfiltration callback endpoint (Coruna)
+c2.0tx.bar/logs,url,Observed HTTP 200 and extracted C2 logging endpoint (DarkSword GHOSTBLADE)
+c2.0tx.bar/stats,url,Extracted C2 exfiltration / telemetry endpoint (DarkSword GHOSTBLADE)
 cdn.ipsadminfastcloud.homes/api,url,Extracted API / tracking collector base URL (Coruna)
 cdn.ipsadminfastcloud.homes/api/ip-sync/sync,url,Observed HTTP 200 visitor-report / tracking beacon endpoint (Coruna)
 cedarwick.top/api/ip-sync/sync,url,Observed HTTP 200 visitor-report / tracking beacon endpoint (DarkSword)
@@ -123,6 +137,7 @@ gukur.icu/result,url,Extracted C2 command-result upload endpoint (DarkSword)
 hvrjp.icu/beacon,url,Extracted C2 check-in beacon endpoint (DarkSword)
 hvrjp.icu/result,url,Extracted C2 command-result upload endpoint (DarkSword)
 ipv6s.icu/api/ip-sync/sync,url,Observed HTTP 200 visitor-report / tracking beacon endpoint (Coruna)
+kx2fbuzk5xgciwx.icu/c2/c2/api/ip-sync/sync,url,Observed HTTP 200 visitor-report / tracking beacon endpoint (Coruna)
 l7bcsnwc7nzr3uo.icu/api/iptj,url,Observed HTTP 200 visitor-report / tracking beacon endpoint (Coruna)
 n3wmlq0iyn29b01.icu/api,url,Extracted API / tracking collector base URL (Coruna)
 n3wmlq0iyn29b01.icu/api/iptj,url,Observed HTTP 200 visitor-report / tracking beacon endpoint (Coruna)
@@ -138,9 +153,6 @@ ugzag.icu/beacon,url,Extracted C2 check-in beacon endpoint (DarkSword)
 ugzag.icu/result,url,Extracted C2 command-result upload endpoint (DarkSword)
 uncopyrightable.icu/api/ip-sync/sync,url,Observed HTTP 200 visitor-report / tracking beacon endpoint (Coruna)
 vrgrt4t33.com/api/ip-sync/sync,url,Observed HTTP 200 visitor-report / tracking beacon endpoint (Coruna) (domain already in published catalog)
-webclip.tts0u.com/WebClip/Create,url,Extracted iOS MDM / WebClip provisioning endpoint (Coruna Matte)
-webclip.tts0u.com/WebClip/Download,url,Extracted iOS MDM / WebClip provisioning endpoint (Coruna Matte)
-webclip.tts0u.com/mobileprovision/embedded.mobileprovision,url,Extracted iOS MDM / WebClip provisioning endpoint (Coruna Matte)
 zsnuv.icu/beacon,url,Extracted C2 check-in beacon endpoint (DarkSword)
 zsnuv.icu/result,url,Extracted C2 command-result upload endpoint (DarkSword)
 134.122.173.102,ip,Confirmed origin IP for appletrc.com (Coruna); investigation pivot

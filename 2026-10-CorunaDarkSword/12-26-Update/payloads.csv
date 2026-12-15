@@ -10,7 +10,7 @@ eeb83bbc76259f10ddb69759998738de403ba359458e43c43e28c33f62596ed0,Coruna,Multi-st
 409912952ea5f5139d20515132aafc6736171a4da3ac12a1e67c6420e289b4d6,Coruna,Multi-stage Coruna exploit loader / main page (HTML/JS),crackbot.cc
 f01edaeb76a7f642f3c2ccd54c214a8e63f49e8c5de9cfed3c0814af89417d62,Coruna,WebKit Stage 1 exploit module (JavaScript),ac.applecache.top
 47038297377c5f0aebba02f3b9bb12c86cafaab0a98f21c35cb8ca3578c49151,Coruna,WebKit Stage 1 exploit module (JavaScript),c.0tx.bar
-507cfc3c7638e8a42b06e228d261f377577afcd1ba99d2fd66cdc7272dea407c,Coruna,WebKit Stage 1 exploit module (JavaScript),(worker via tiema.ir)
+507cfc3c7638e8a42b06e228d261f377577afcd1ba99d2fd66cdc7272dea407c,Coruna,WebKit Stage 1 exploit module (JavaScript),c.0tx.bar` (blob worker via `tiema.ir`)
 540e85f3489cf94c4a85771c36fcc377813a28568a70227352d22d2ca1d5c062,Coruna,WebKit Stage 1 exploit module (JavaScript),c.0tx.bar
 8f9aa573559213044bc4776f96be999ea5a7d431f29bb7d7e7fb6690b18f88f5,Coruna,WebKit Stage 1 exploit module (JavaScript),c.0tx.bar
 b1223dbec2fcfabfd5eec2433a7227805041dc95a0df09bfeb3c775b2c47d607,Coruna,Multi-stage Coruna exploit loader / main page (HTML/JS),apple-dns-relay.com
@@ -46,19 +46,23 @@ ce3591a900bd886c5977ef443b540120f6c947e2e098585ca8b50f8cef31abbc,DarkSword,JavaS
 d070c2e94a08482d775ccb535f73ad7eb094d019202cd6321e69ef8c5bdc8e84,DarkSword,JavaScript privilege-escalation / implant library bundle (iOS 18),ugzag.icu
 db7cf157f7e732427b9d650b1da033cc619c371f31e39524d97de594ef333160,DarkSword,JavaScript RCE loader stage (iOS 18),3llqm27abwpzmfd.cc
 f4707457bd538daa9f45deca5d40a88028cacb1cb037c156f4aaf2ea91c61476,DarkSword,JavaScript RCE loader stage (iOS 18),aj.scriptcachehub.com
+0d6d0d6574b83b535ee28aa95d00d65bf50332f4125c8f6802ddef4176776102,DarkSword,"WebKit exploit worker blob (iOS 18.6; per-domain config, spawned by `DarkSword_RCE_Loader`)",gukur.icu` (blob worker)
+306e61e5f07f1e9506fdfa6dd5a3bff89a55e616adc7072a8ecc1973044110ab,DarkSword,"WebKit exploit worker blob (iOS 18.6; per-domain config, spawned by `DarkSword_RCE_Loader`)",zsnuv.icu` (blob worker)
+536e4a99aa4628096ddebe73a5919ef3b3a584ac27bd3b6f170127e867c1311f,DarkSword,"WebKit exploit worker blob (iOS 18.6; per-domain config, spawned by `DarkSword_RCE_Loader`)",dziro.icu` (blob worker)
+586b3fd22a5bbf8ee17665bc7709c64f04145bddfbd77a97b680915d02f82286,DarkSword,"WebKit exploit worker blob (iOS 18.6; per-domain config, spawned by `DarkSword_RCE_Loader`)",ugzag.icu` (blob worker)
+a35f7f7f125abcef35fc5c9186be528701d7213cfc9fa85da7fa0775b6ceaac2,DarkSword,"WebKit exploit worker blob (iOS 18.6; per-domain config, spawned by `DarkSword_RCE_Loader`)",hvrjp.icu` (blob worker)
+af3aafe42f15dfdc3d5da64ff877680b4b5eb8f8fa32d95dac622f62ff3ba016,DarkSword,"WebKit exploit worker blob (iOS 18.6; per-domain config, spawned by `DarkSword_RCE_Loader`)",ngrci.icu` (blob worker)
+a6e6edb570a9c211ac3ae668ed5758715bbd6eed38adccba7bc7681275638709,DarkSword,Browser post-exploit collector & C2 loop (`/lp-ds/post_exploit.js`),b5ido-8qg3j96fsd1.lol
+1ad3abbbe73890df48e79e44236a0d05fd2ecb3fe7648774f6345c1af51c378c,DarkSword,iOS 26.5 WebKit exploit worker stage (`/lp-ds/rce_worker_26.5_fixed.js`),b5ido-8qg3j96fsd1.lol
 7ba4e179e770e9305359ebf2915fd8c3693d9776c28f291a9e9afb1a58e5e2c3,DarkSword (GHOSTBLADE),JavaScript/Wasm datamine implant stage (G_Datamine_GHOSTBLADE_1),ac.applecache.top
 6d952b5279d6b0dcdff50a86c32e485522820e33381f2ade79af5ad8e2e443be,DarkSword (GHOSTBLADE),JavaScript/Wasm datamine implant stage (G_Datamine_GHOSTBLADE_1),land.k8n8.shop
 0afc7133b4062ef96c68a31950682c0aaf99d9f3c29abe687814aeafe26f50e1,GhostWave B9,"WebKit exploit worker stage (iOS 18.4-18.7.2, DarkSword fork)",bodpp.com
 2fcaddc4189b9b39ad535cd07933601cbff6ced2e1740ebbc12dea1b50960606,GhostWave B9,"HTML exploit entry page (iOS 18.4-18.7.2, DarkSword fork)",bodpp.com
+d14375bb4492b162997b0be0ebc21156cf64ceeaab47fecbb69b2ad5b99a88ec,GhostWave B9,CVE-2025-43818 HEIC exploit trigger (`/v10_chain/B9/evil_43818.heic`; also served under `/C10/`),bodpp.com
 d5292cdf1a3b6ffeee6cbb8ba4d7a35ac81d075e9ef4f19a520fc9659155fbc9,GhostWave B9,"rce_loader.js dispatch loader (iOS 18.4-18.7.2, DarkSword fork)",bodpp.com
-f7841f5f4de33d0f3bbd007bf3c8b645c3f63dbb346732962e6e27f04ed69f05,GhostWave B9,"WebKit exploit worker stage (iOS 18.4-18.7.2, DarkSword fork)",(worker via qqpmlu.shop)
+f7841f5f4de33d0f3bbd007bf3c8b645c3f63dbb346732962e6e27f04ed69f05,GhostWave B9,"WebKit exploit worker stage (iOS 18.4-18.7.2, DarkSword fork)",bodpp.com` (blob worker via `qqpmlu.shop`)
 fef49ec167c43036f19af537bcb75943080bb488c87022a144105d6dab71be60,GhostWave B9,"rce_loader.js dispatch loader (iOS 18.4-18.7.2, DarkSword fork)",bodpp.com
-0d6d0d6574b83b535ee28aa95d00d65bf50332f4125c8f6802ddef4176776102,GhostWave C10,Non-DEAD iOS 26 sandbox/kernel escalation stage candidate,(worker via gukur.icu)
-0e88d80db413e9f26c2e6e1f2ee61e1b0a193f41c24ef602b34d9559528f141d,GhostWave C10,Non-DEAD iOS 26 sandbox/kernel escalation stage candidate,bodpp.com
-977b4d60af3a8087a6d891eea6d4ea6c8954dcbec19962d9e5321494efbffe65,GhostWave C10,Non-DEAD iOS 26 sandbox/kernel escalation stage candidate,ac.applecache.top
-f8f57fb566f05851aa00ce3159b27cb6df1c549177c55dd8eb52a2dbee8b8669,GhostWave C10,Non-DEAD iOS 26 sandbox/kernel escalation stage candidate,(worker via qqpmlu.shop)
-306e61e5f07f1e9506fdfa6dd5a3bff89a55e616adc7072a8ecc1973044110ab,GhostWave C10,Non-DEAD iOS 26 sandbox/kernel escalation stage candidate,(worker via zsnuv.icu)
-536e4a99aa4628096ddebe73a5919ef3b3a584ac27bd3b6f170127e867c1311f,GhostWave C10,Non-DEAD iOS 26 sandbox/kernel escalation stage candidate,(worker via dziro.icu)
-586b3fd22a5bbf8ee17665bc7709c64f04145bddfbd77a97b680915d02f82286,GhostWave C10,Non-DEAD iOS 26 sandbox/kernel escalation stage candidate,(worker via ugzag.icu)
-a35f7f7f125abcef35fc5c9186be528701d7213cfc9fa85da7fa0775b6ceaac2,GhostWave C10,Non-DEAD iOS 26 sandbox/kernel escalation stage candidate,(worker via hvrjp.icu)
-af3aafe42f15dfdc3d5da64ff877680b4b5eb8f8fa32d95dac622f62ff3ba016,GhostWave C10,Non-DEAD iOS 26 sandbox/kernel escalation stage candidate,(worker via ngrci.icu)
+0e88d80db413e9f26c2e6e1f2ee61e1b0a193f41c24ef602b34d9559528f141d,GhostWave C10 (lab),"Unweaponized iOS 26.x lab-fork WebKit worker (`/v10_chain/C10/rce_worker_26.x.js`; `usable_grade=RESEARCH`, `weaponized=false`)",bodpp.com
+f8f57fb566f05851aa00ce3159b27cb6df1c549177c55dd8eb52a2dbee8b8669,GhostWave C10 (lab),"Unweaponized iOS 26.x lab-fork WebKit worker (`LDY_CONFIG`-prefixed blob copy; `usable_grade=RESEARCH`, `weaponized=false`)",bodpp.com` (blob worker via `qqpmlu.shop`)
+96877058497f2c33672fcd024a6577b0d3d7655e6ed293faccb028bf7e1b49e7,GhostWave C10 (lab),Unweaponized iOS 26 sandbox-escape stage (`/v10_chain/C10/sbx0_main_26.js`),bodpp.com
+6c7b694b48307c27919dc3fcb11e7ee86070551f8e223a5c6d51b871b1ba19d4,GhostWave C10 (lab),Unweaponized PhysOOB kernel R/W research stage (`/C10/chains/liangri/physoob_v2.js`),ac.applecache.top
